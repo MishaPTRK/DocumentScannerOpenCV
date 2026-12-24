@@ -1,7 +1,7 @@
 import cv2
 import numpy
 
-image = cv2.imread("photo.jpg")
+image = cv2.imread("expl/photo.jpg")
 gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
 
 result = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
